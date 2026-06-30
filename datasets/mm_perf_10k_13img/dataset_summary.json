@@ -1,0 +1,40 @@
+{
+  "root": "/data/xf/datasets/mm_perf_10k_13img",
+  "image_size": [
+    288,
+    256
+  ],
+  "images_per_transport": 1500,
+  "images_per_request": 13,
+  "requests_per_transport": 94,
+  "warmup_requests": 10,
+  "single_requests": 20,
+  "concurrency16_requests": 64,
+  "text_target_chars": 10000,
+  "transports": {
+    "local_file": {
+      "image_count": 1500,
+      "request_count": 94,
+      "used_images": 1222,
+      "spare_images": 278,
+      "image_manifest": "local_file/images_manifest.jsonl",
+      "request_manifest": "local_file/requests.jsonl"
+    },
+    "http": {
+      "image_count": 1500,
+      "request_count": 94,
+      "used_images": 1222,
+      "spare_images": 278,
+      "image_manifest": "http/images_manifest.jsonl",
+      "request_manifest": "http/requests.jsonl"
+    },
+    "base64": {
+      "image_count": 1500,
+      "request_count": 94,
+      "used_images": 1222,
+      "spare_images": 278,
+      "image_manifest": "base64/images_manifest.jsonl",
+      "request_manifest": "base64/requests.jsonl"
+    }
+  }
+}
